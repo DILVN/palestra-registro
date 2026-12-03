@@ -1,0 +1,7 @@
+import {useState} from 'react';
+export default function Calendar({dates,selected,onSelect}) {
+  const [month,setMonth]=useState(()=>new Date((dates.at(-1)||new Date().toISOString().slice(0,10)).slice(0,7)+'-01T12:00:00'));
+  const year=month.getFullYear(),m=month.getMonth(),days=new Date(year,m+1,0).getDate(),offset=(month.getDay()+6)%7;
+  const prefix=`${year}-${String(m+1).padStart(2,'0')}`;
+  return <section className="calendar" aria-label="Calendario allenamenti"><div className="calendar-header"><button aria-label="Mese precedente" onClick={()=>setMonth(new Date(year,m-1,1,12))}>‹</button><h2>{month.toLocaleDateString('it-IT',{month:'long',year:'numeric'})}</h2><button aria-label="Mese successivo" onClick={()=>setMonth(new Date(year,m+1,1,12))}>›</button></div><div className="calendar-grid">{['L','M','M','G','V','S','D'].map((d,i)=><span key={i}>{d}</span>)}{Array.from({length:offset},(_,i)=><span key={'blank'+i}/>)}{Array.from({length:days},(_,i)=>{const date=prefix+'-'+String(i+1).padStart(2,'0');return <button key={date} data-workout={dates.includes(date)} aria-pressed={selected===date} aria-label={`${i+1} ${month.toLocaleDateString('it-IT',{month:'long',year:'numeric'})}${dates.includes(date)?', allenamento':''}`} onClick={()=>onSelect(selected===date?null:date)}>{i+1}</button>})}</div>{selected&&<button className="calendar-clear" onClick={()=>onSelect(null)}>Mostra tutto lo storico</button>}</section>;
+}

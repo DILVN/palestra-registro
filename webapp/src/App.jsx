@@ -1,6 +1,11 @@
-import { useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import Calendar from './components/Calendar';
+import EntrySheet from './components/EntrySheet';
+import { readEntries, appendEntry, mergeJournal, STORAGE_KEY } from './journal-storage';
+import './lorenzo-theme.css';
 import { StackedBars } from './components/StackedBars';
-import dati from './data/registro.json';
+import StrengthIndex from './components/StrengthIndex';
+import originalData from './data/registro.json';
 
 // ---------- utilità ----------
 const fmt = (n) => n.toLocaleString('it-IT', { maximumFractionDigits: 2 });
@@ -21,6 +26,8 @@ const GRUPPI = [
   ['Bicipiti', /curl/i], ['Tricipiti', /push ?down/i], ['Gambe', /squat|leg |leg press|affondi|stacco|linear leg/i],
 ];
 
+function createJournalView(dati) {
+// Derived records are recomputed only after a successful local save.
 // ---------- dati derivati ----------
 const sessioni = dati.sessioni;
 const esercizi = (() => {
@@ -437,7 +444,7 @@ function GraficoForza({ settimane, sedute, evidenziata }) {
           const on = modo === 'settimana' ? p.chiave === evidenziata : (indice.ultima && p.chiave === indice.ultima.data);
           return (
             <g key={p.chiave}>
-              <rect x={x} y={H - B - h} width={barW} height={h} rx="4" fill={on ? 'var(--acc)' : 'rgba(200, 255, 46, .28)'} />
+              <rect x={x} y={H - B - h} width={barW} height={h} rx="4" fill={on ? 'var(--acc)' : 'rgba(208, 208, 212, .28)'} />
               <text x={x + barW / 2} y={H - 8} textAnchor="middle" className="forza-tick">{p.short}</text>
             </g>
           );
@@ -543,7 +550,8 @@ function Home({ apri }) {
         </>
       )}
 
-      <h2 className="sez">Kg sollevati</h2>
+      <StrengthIndex journal={dati} />
+      <h2 className="sez">Volume di allenamento</h2>
       <p className="sez-sub">Carico × ripetizioni di ogni serie, riscaldamento compreso. I dischi per lato e i manubri valgono il doppio; trazioni e dips a corpo libero usano il peso corporeo. La corsa non conta.</p>
       <section className="card forza">
         <p className="occhiello">{indice.etichetta}</p>
@@ -778,11 +786,14 @@ function Sessione({ s, aperta, toggle }) {
 }
 
 function Storico() {
-  const lista = sessioni.slice().reverse();
+  const [selected,setSelected] = useState(null);
+  const lista = sessioni.slice().reverse().filter(s=>!selected||s.data===selected);
   const [aperta, setAperta] = useState(lista[0]?.data);
   return (
     <>
       <header className="testa"><h1>Storico</h1></header>
+      <Calendar dates={sessioni.map(s=>s.data)} selected={selected} onSelect={date=>{setSelected(date);setAperta(date)}}/>
+      {selected && !lista.length && <p className="nota">Nessun allenamento registrato in questa data.</p>}
       {lista.map((s) => <Sessione key={s.data} s={s} aperta={aperta === s.data} toggle={() => setAperta(aperta === s.data ? null : s.data)} />)}
     </>
   );
@@ -790,7 +801,7 @@ function Storico() {
 
 const TAB = [['home', 'Home', 'M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z'], ['esercizi', 'Esercizi', 'M2 10h3v4H2zM19 10h3v4h-3zM5 7h3v10H5zM16 7h3v10h-3zM8 11h8v2H8z'], ['storico', 'Storico', 'M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7zm-1 4h2v5l4 2-1 1.7-5-2.7z']];
 
-export default function App() {
+function JournalView() {
   const h = decodeURIComponent(window.location.hash.slice(1)).split('/');
   const [tab, setTab] = useState(TAB.some(([id]) => id === h[0]) ? h[0] : 'home');
   const [sel, setSel] = useState(h[0] === 'esercizi' ? h[1] || null : null);
@@ -811,4 +822,37 @@ export default function App() {
       </nav>
     </div>
   );
+}
+
+return JournalView;
+}
+
+export default function App() {
+  const [entries,setEntries]=useState([]);
+  const [error,setError]=useState('');
+  const [sheet,setSheet]=useState(false);
+  const [notice,setNotice]=useState('');
+  useEffect(()=>{
+    const sync=()=>{try{setEntries(readEntries(localStorage));setError('')}catch{setError('Impossibile leggere i dati locali. Non verranno sovrascritti.')}};
+    sync();
+    const onStorage=e=>{if(e.key===STORAGE_KEY)sync()};
+    window.addEventListener('storage',onStorage);return ()=>window.removeEventListener('storage',onStorage);
+  },[]);
+  const merged=useMemo(()=>mergeJournal(originalData,entries),[entries]);
+  const View=useMemo(()=>createJournalView(merged),[merged]);
+  const names=useMemo(()=>[...new Set(merged.sessioni.flatMap(s=>s.serie.map(x=>x.esercizio)))].sort(),[merged]);
+  function save(entry) {
+    const next=appendEntry(localStorage,entry);setEntries(next);setSheet(false);setNotice('Registrazione salvata su questo dispositivo.');
+  }
+  function download() {
+    const blob=new Blob([JSON.stringify({version:1,exportedAt:new Date().toISOString(),journal:merged,localEntries:entries},null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='palestra-registro-'+oggiParigi()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+  return <>
+    <div className="journal-tools"><button onClick={download} aria-label="Esporta tutti i dati">Esporta ↗</button><button className="new-entry" disabled={!!error} onClick={()=>{setNotice('');setSheet(true)}}>＋ Registra</button></div>
+    {error&&<p className="journal-notice" role="alert">{error}</p>}
+    {notice&&<p className="journal-notice" role="status">{notice}</p>}
+    <View/>
+    {sheet&&<EntrySheet onClose={()=>setSheet(false)} onSave={save} names={names}/>}
+  </>;
 }

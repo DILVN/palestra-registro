@@ -73,3 +73,44 @@ curl -s -o /dev/null -w "%{http_code}\n" https://palestra-registro.vercel.app/
 ```
 Deve rispondere `200` con l'HTML dell'app (titolo "Palestra – Registro"), senza login.
 Se risponde `302` verso `https://vercel.com/sso-api…`, la protezione è stata riattivata.
+
+## Interfaccia e nuovi inserimenti (dicembre 2026)
+
+Il tema in `src/lorenzo-theme.css` riprende la palette e i componenti dell'app
+[LvelaCOQ/workout-journal](https://github.com/LvelaCOQ/workout-journal): superfici
+scure, tipografia chiara, navigazione flottante, calendario e moduli dal basso.
+Il salvataggio server e il diario inizialmente vuoto di quel progetto **non** sono
+stati importati. Registro, unità di carico, note e calcoli precedenti restano la base.
+
+**Registra** aggiunge allenamenti (più serie, unità e note) oppure peso corporeo.
+I nuovi dati sono salvati soltanto nel browser/dispositivo corrente, nella chiave
+`palestra-registro:entries:v1`; non sono sincronizzati con GitHub o altri dispositivi.
+**Esporta** scarica il registro completo, più le nuove registrazioni con i loro ID.
+Conservare questa copia prima di cambiare dispositivo o cancellare i dati del browser.
+Non esiste un reset automatico, né un comando per eliminare lo storico importato.
+
+`registro.md` resta la fonte degli aggiornamenti condivisi pubblicati tramite build.
+Per integrare gli inserimenti locali nello storico condiviso occorre riconciliare
+l'esportazione e gli ID: non ricopiare gli stessi inserimenti due volte.
+
+Verifica: `npm test`, `npm run lint`, `npm run build`. Con Playwright e i browser
+Chromium/WebKit disponibili, `node tests/browser.cjs http://127.0.0.1:5174`
+verifica inserimento, note, ricaricamento ed esportazione in contesti isolati.
+
+### Indice di forza
+
+La home distingue volume (calcolo precedente invariato) e indice di forza stimato.
+L'indice usa la migliore serie giornaliera da 1–12 ripetizioni, separando esercizio,
+variante e unità esplicita. Confronta ultima e prima data di ogni combinazione e
+calcola la media geometrica dei rapporti. Una sola data non produce un confronto.
+Corpo libero, aiuto, unità non specificate e dati non idonei rimangono nel diario,
+ma sono esclusi dall'indice. Non vengono ricostruite varianti dalle note.
+Le date e le note delle due serie sono consultabili in home. La copertura cambia
+con gli esercizi: il numero non rappresenta una variazione settimanale o un test 1RM.
+Il modulo mantiene ora anche una variante esplicita; le vecchie note non vengono
+spostate o riscritte. Nessuna migrazione o modifica ai dati storici.
+
+Revisione Interface Craft: la card usa un solo numero principale, superfici e
+spaziatura coerenti con il tema, spiegazione e confronti apribili su richiesta.
+Nel contesto della palestra la priorità è leggere il risultato rapidamente e
+poterne verificare le basi senza riempire la schermata di formule.
