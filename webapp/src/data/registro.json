@@ -1,0 +1,2544 @@
+{
+  "generato": "2026-12-03T11:54:02.494Z",
+  "sessioni": [
+    {
+      "data": "2026-10-05",
+      "etichetta": "",
+      "serie": [],
+      "corse": [],
+      "altro": []
+    },
+    {
+      "data": "2026-10-26",
+      "etichetta": "lunedì",
+      "serie": [
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 30,
+          "unita": "",
+          "reps": 5,
+          "note": "primo set"
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Incline chest press (macchina a perno)",
+          "variante": "macchina a perno",
+          "kg": 15,
+          "unita": "",
+          "reps": 8,
+          "note": "facile; non sicuro se totale o per lato"
+        },
+        {
+          "esercizio": "Incline chest press (macchina a perno)",
+          "variante": "macchina a perno",
+          "kg": 15,
+          "unita": "",
+          "reps": 8,
+          "note": "secondo set"
+        },
+        {
+          "esercizio": "Incline chest press (macchina a perno)",
+          "variante": "macchina a perno",
+          "kg": 20,
+          "unita": "",
+          "reps": 8,
+          "note": "facile"
+        },
+        {
+          "esercizio": "Incline chest press (macchina a perno)",
+          "variante": "macchina a perno",
+          "kg": 20,
+          "unita": "",
+          "reps": 8,
+          "note": "secondo set"
+        }
+      ],
+      "corse": [],
+      "altro": []
+    },
+    {
+      "data": "2026-10-27",
+      "etichetta": "martedì, extra: parte alta",
+      "serie": [
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "",
+          "reps": 7,
+          "note": "quarta serie, stanco"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 10,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 10,
+          "unita": "totali",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 12.5,
+          "unita": "totali",
+          "reps": 5,
+          "note": "10 kg + 2 blocchetti da 1,25"
+        },
+        {
+          "esercizio": "Push down ai cavi a un braccio",
+          "variante": "senza maniglia",
+          "kg": 2.5,
+          "unita": "per braccio",
+          "reps": 10,
+          "note": "riscaldamento"
+        },
+        {
+          "esercizio": "Push down ai cavi a un braccio",
+          "variante": "",
+          "kg": 5,
+          "unita": "per braccio",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down ai cavi a un braccio",
+          "variante": "",
+          "kg": 5,
+          "unita": "per braccio",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 30,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        }
+      ],
+      "corse": [
+        {
+          "nome": "Corsa serale (Strava, 18:42)",
+          "km": 5.09,
+          "tempo": "35:58",
+          "passo": "7:04/km",
+          "dislivello": 36,
+          "kcal": 386,
+          "note": "2° miglior tempo su Jaurès > Bol..., 3° su Pont de l'Aqueduc Est-Ouest"
+        }
+      ],
+      "altro": []
+    },
+    {
+      "data": "2026-10-28",
+      "etichetta": "mercoledì",
+      "serie": [],
+      "corse": [
+        {
+          "nome": "Corsa (Strava, 18:22, con Matteo C)",
+          "km": 8.41,
+          "tempo": "46:48",
+          "passo": "5:34/km",
+          "dislivello": 12,
+          "kcal": 632,
+          "note": "miglior 5K del 2026 (-2:31)"
+        }
+      ],
+      "altro": []
+    },
+    {
+      "data": "2026-10-29",
+      "etichetta": "giovedì, extra",
+      "serie": [
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 20,
+          "unita": "",
+          "reps": 10,
+          "note": "solo bilanciere"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 30,
+          "unita": "",
+          "reps": 8,
+          "note": "5 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 5,
+          "note": "10 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 4,
+          "note": "15 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 55,
+          "unita": "",
+          "reps": 3,
+          "note": "17,5 kg per lato"
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 10,
+          "unita": "per lato",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 15,
+          "unita": "per lato",
+          "reps": 8,
+          "note": "facile"
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 8,
+          "note": "abbastanza facile"
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 25,
+          "unita": "per lato",
+          "reps": 8,
+          "note": "al limite, record"
+        },
+        {
+          "esercizio": "Trazioni presa stretta",
+          "variante": "",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa stretta",
+          "variante": "",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 10,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 12.5,
+          "unita": "totali",
+          "reps": 7,
+          "note": "cedimento"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 12.5,
+          "unita": "totali",
+          "reps": 6,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Peso corporeo: 68,8 kg (sera, pantaloni Protect e scarpe)"
+      ],
+      "pesoCorporeo": 68.8
+    },
+    {
+      "data": "2026-10-30",
+      "etichetta": "venerdì",
+      "serie": [
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 28,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": "facile; kneeling chin/dip machine, contrappeso: meno kg = più difficile"
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 28,
+          "unita": "aiuto",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 21,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa normale (assistite)",
+          "variante": "assistite",
+          "kg": 21,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 21,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 40,
+          "unita": "",
+          "reps": 4,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 40,
+          "unita": "",
+          "reps": 3,
+          "note": "voleva 4"
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Riscaldamento"
+      ]
+    },
+    {
+      "data": "2026-11-01",
+      "etichetta": "domenica, extra braccia",
+      "serie": [
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 10,
+          "unita": "",
+          "reps": 12,
+          "note": "circa, numero non preciso"
+        },
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 10,
+          "unita": "",
+          "reps": 12,
+          "note": "circa"
+        },
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 10,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa stretta",
+          "variante": "",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa stretta",
+          "variante": "",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 12.5,
+          "unita": "totali",
+          "reps": 10,
+          "note": "record"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 12.5,
+          "unita": "totali",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl a martello alla corda",
+          "variante": "cavi",
+          "kg": 10,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl a martello alla corda",
+          "variante": "cavi",
+          "kg": 12.5,
+          "unita": "",
+          "reps": 10,
+          "note": "fatti bene"
+        },
+        {
+          "esercizio": "Curl a martello alla corda",
+          "variante": "cavi",
+          "kg": 15,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 17.5,
+          "unita": "totali",
+          "reps": 3,
+          "note": "nuovo carico massimo"
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Riscaldamento: curl manubri 4 kg, qualche ripetizione a caso",
+        "Peso corporeo: 67 kg (senza i pantaloni Protect dell'altra volta; non confrontabile esattamente con 68,8 del 29/10)"
+      ],
+      "pesoCorporeo": 67
+    },
+    {
+      "data": "2026-11-03",
+      "etichetta": "martedì, petto",
+      "serie": [
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 25,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 30,
+          "unita": "per lato",
+          "reps": 5,
+          "note": "record: nuovo carico massimo, prima 25 per lato x 8 il 29/10"
+        },
+        {
+          "esercizio": "Dips (assistite)",
+          "variante": "assistite",
+          "kg": 14,
+          "unita": "aiuto",
+          "reps": 5,
+          "note": "kneeling chin/dip machine, contrappeso: meno kg = più difficile"
+        },
+        {
+          "esercizio": "Dips (assistite)",
+          "variante": "assistite",
+          "kg": 14,
+          "unita": "aiuto",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Dips (assistite)",
+          "variante": "assistite",
+          "kg": 14,
+          "unita": "aiuto",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 32.5,
+          "unita": "",
+          "reps": 10,
+          "note": "prima serie"
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 40,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": []
+    },
+    {
+      "data": "2026-11-05",
+      "etichetta": "giovedì",
+      "serie": [
+        {
+          "esercizio": "Trazioni presa normale (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 3,
+          "note": "praticamente il suo massimo"
+        },
+        {
+          "esercizio": "Trazioni presa normale (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 3,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa normale (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 3,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa normale (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 3,
+          "note": ""
+        },
+        {
+          "esercizio": "Lat pulldown (dischi)",
+          "variante": "dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 20,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 20,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 35,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Peso corporeo: 68 kg (pantaloni corti leggeri e scarpe Asics)"
+      ],
+      "pesoCorporeo": 68
+    },
+    {
+      "data": "2026-11-06",
+      "etichetta": "venerdì",
+      "serie": [
+        {
+          "esercizio": "Linear leg press",
+          "variante": "",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Linear leg press",
+          "variante": "",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Linear leg press",
+          "variante": "",
+          "kg": 10,
+          "unita": "per lato",
+          "reps": 6,
+          "note": "20 kg totali"
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 28,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 28,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 21,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 14,
+          "unita": "aiuto",
+          "reps": 4,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 30,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 45,
+          "unita": "",
+          "reps": 4,
+          "note": "ceduto; ultima ripetizione sporca, aveva detto 5"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 10,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 12.5,
+          "unita": "totali",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 15,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 17.5,
+          "unita": "totali",
+          "reps": 6,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": []
+    },
+    {
+      "data": "2026-11-10",
+      "etichetta": "martedì, petto",
+      "serie": [
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 30,
+          "unita": "",
+          "reps": 5,
+          "note": "5 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 5,
+          "note": "10 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 5,
+          "note": "15 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 60,
+          "unita": "",
+          "reps": 3,
+          "note": "20 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 62.5,
+          "unita": "",
+          "reps": 3,
+          "note": "21,25 kg per lato, al massimo; record, prima 55 x 3 il 29/10"
+        },
+        {
+          "esercizio": "Pectoral fly",
+          "variante": "macchina",
+          "kg": 27.5,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Pectoral fly",
+          "variante": "macchina",
+          "kg": 32.5,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Pectoral fly",
+          "variante": "macchina",
+          "kg": 35,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Dips (assistite)",
+          "variante": "assistite",
+          "kg": 14,
+          "unita": "aiuto",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Dips (assistite)",
+          "variante": "assistite",
+          "kg": 7,
+          "unita": "aiuto",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Dips (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": "prima volta senza aiuto"
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 32.5,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 40,
+          "unita": "",
+          "reps": 10,
+          "note": "prima 40 x 5 il 3/11"
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 55,
+          "unita": "",
+          "reps": 5,
+          "note": "faticoso; record, prima 40 x 5"
+        },
+        {
+          "esercizio": "Push down ai cavi",
+          "variante": "",
+          "kg": 7.5,
+          "unita": "",
+          "reps": 10,
+          "note": "tipo di presa non specificato"
+        },
+        {
+          "esercizio": "Push down ai cavi",
+          "variante": "",
+          "kg": 10,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down ai cavi",
+          "variante": "",
+          "kg": 12.5,
+          "unita": "",
+          "reps": 7,
+          "note": "tecnica sporca"
+        }
+      ],
+      "corse": [],
+      "altro": []
+    },
+    {
+      "data": "2026-11-12",
+      "etichetta": "giovedì, schiena; spostata dal mercoledì 11, palestra chiusa per la festa",
+      "serie": [
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 45,
+          "unita": "",
+          "reps": 5,
+          "note": "record vs 40 kg x 6 il 26/10"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 45,
+          "unita": "",
+          "reps": 7,
+          "note": "record, pulite; prima 45 kg x 4 il 6/11, ceduto"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 45,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 3,
+          "note": "fatte male; dopo lat e rematore, già stanco"
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 3,
+          "note": "fatte male"
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 3,
+          "note": "fatte male"
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 3,
+          "note": "fatte male"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 12.5,
+          "unita": "totali",
+          "reps": 10,
+          "note": "riscaldamento"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 17.5,
+          "unita": "totali",
+          "reps": 8,
+          "note": "meglio delle 17,5 x 6 del 6/11"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "totali",
+          "reps": 5,
+          "note": "prima volta a 20 kg"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "totali",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 22.5,
+          "unita": "totali",
+          "reps": 3,
+          "note": "nuovo carico massimo"
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Lat machine: 30 kg (riscaldamento; reps non comunicate)",
+        "Peso corporeo: 69 kg (sera, scarpe Salomon e pantaloni Protect pesanti; stessi pantaloni Protect del 29/10)"
+      ],
+      "pesoCorporeo": 69
+    },
+    {
+      "data": "2026-11-15",
+      "etichetta": "domenica, petto/push",
+      "serie": [
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 30,
+          "unita": "",
+          "reps": 5,
+          "note": "5 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 5,
+          "note": "10 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 3,
+          "note": "15 kg per lato, facile"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 60,
+          "unita": "",
+          "reps": 1,
+          "note": "20 kg per lato"
+        },
+        {
+          "esercizio": "Panca piana bilanciere",
+          "variante": "",
+          "kg": 65,
+          "unita": "",
+          "reps": 3,
+          "note": "22,5 kg per lato, con fatica; record, prima 62,5 x 3 il 10/11"
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 22.5,
+          "unita": "per lato",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 25,
+          "unita": "per lato",
+          "reps": 8,
+          "note": "record, prima 20 per lato x 5 il 3/11"
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 35,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 37.5,
+          "unita": "",
+          "reps": 3,
+          "note": "ceduto alla quarta"
+        },
+        {
+          "esercizio": "Dips (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Dips (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Dips (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": "record, prima 1 serie da 5"
+        },
+        {
+          "esercizio": "Push down ai cavi",
+          "variante": "",
+          "kg": 10,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down ai cavi",
+          "variante": "",
+          "kg": 10,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 15,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "totali",
+          "reps": 4,
+          "note": "record, prima 22,5 x 3 il 12/11"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "totali",
+          "reps": 3,
+          "note": ""
+        }
+      ],
+      "corse": [
+        {
+          "nome": "Corsa",
+          "km": 2,
+          "tempo": "",
+          "passo": "",
+          "dislivello": null,
+          "kcal": null,
+          "note": "extra sotto la pioggia (dopo la palestra)"
+        }
+      ],
+      "altro": [
+        "Peso corporeo: 69,5 kg (pantaloni leggeri soliti + scarpe Asics, non le Salomon)"
+      ],
+      "pesoCorporeo": 69.5
+    },
+    {
+      "data": "2026-11-16",
+      "etichetta": "lunedì, schiena/spalle",
+      "serie": [
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 28,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 28,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 28,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 21,
+          "unita": "aiuto",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 21,
+          "unita": "aiuto",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 30,
+          "unita": "",
+          "reps": 10,
+          "note": "riscaldamento"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 45,
+          "unita": "",
+          "reps": 8,
+          "note": "con un po' di slancio"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 5,
+          "note": "record, pulite; prima 45 kg x 7 il 12/11"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 5,
+          "note": "pulite"
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 35,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 40,
+          "unita": "",
+          "reps": 5,
+          "note": "record, prima 40 kg x 4 il 30/10"
+        }
+      ],
+      "corse": [],
+      "altro": []
+    },
+    {
+      "data": "2026-11-17",
+      "etichetta": "martedì, braccia",
+      "serie": [
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 12.5,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 15,
+          "unita": "totali",
+          "reps": 4,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 17.5,
+          "unita": "totali",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "totali",
+          "reps": 4,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 22.5,
+          "unita": "totali",
+          "reps": 3,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 27.5,
+          "unita": "totali",
+          "reps": 2,
+          "note": "carico più alto mai fatto; prima 25 kg x 4 il 15/11"
+        }
+      ],
+      "corse": [],
+      "altro": []
+    },
+    {
+      "data": "2026-11-19",
+      "etichetta": "giovedì, push",
+      "serie": [
+        {
+          "esercizio": "Panca manubri",
+          "variante": "",
+          "kg": 16,
+          "unita": "per manubrio",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Panca manubri",
+          "variante": "",
+          "kg": 22,
+          "unita": "per manubrio",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Panca multipower",
+          "variante": "Technogym, peso bilanciere sconosciuto",
+          "kg": 10,
+          "unita": "per lato",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Panca multipower",
+          "variante": "Technogym, peso bilanciere sconosciuto",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 5,
+          "note": "a cedimento; reps da confermare"
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 30,
+          "unita": "per lato",
+          "reps": 5,
+          "note": "facile"
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 32.5,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 35,
+          "unita": "per lato",
+          "reps": 5,
+          "note": "record, prima 25 per lato x 8 il 15/11"
+        },
+        {
+          "esercizio": "Shoulder press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 25,
+          "unita": "per lato",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 27.5,
+          "unita": "per lato",
+          "reps": 3,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Peso corporeo: 69,7 kg (abbigliamento non indicato)"
+      ],
+      "pesoCorporeo": 69.7
+    },
+    {
+      "data": "2026-11-20",
+      "etichetta": "venerdì, gambe/schiena",
+      "serie": [
+        {
+          "esercizio": "Squat multipower",
+          "variante": "Technogym, peso bilanciere sconosciuto",
+          "kg": 5,
+          "unita": "per lato",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Squat multipower",
+          "variante": "Technogym, peso bilanciere sconosciuto",
+          "kg": 10,
+          "unita": "per lato",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 7,
+          "note": "record, prima 6 il 6/11"
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 7,
+          "note": "record, prima 6 il 6/11"
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 7,
+          "note": "record, prima 6 il 6/11"
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 55,
+          "unita": "",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 60,
+          "unita": "",
+          "reps": 4,
+          "note": "record, prima 45 x 5 il 12/11"
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 25,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 35,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 45,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 4,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "totali",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "totali",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "totali",
+          "reps": 3,
+          "note": "nuovo carico massimo, prima 27,5 x 2 il 17/11"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "totali",
+          "reps": 3,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "totali",
+          "reps": 5,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": []
+    },
+    {
+      "data": "2026-11-23",
+      "etichetta": "lunedì, push",
+      "serie": [
+        {
+          "esercizio": "Dips (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Dips (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Dips (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 10,
+          "note": "record, prima 6 il 15/11"
+        },
+        {
+          "esercizio": "Dips (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Pectoral fly",
+          "variante": "macchina",
+          "kg": 27.5,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Pectoral fly",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Pectoral fly",
+          "variante": "macchina",
+          "kg": 32.5,
+          "unita": "",
+          "reps": 7,
+          "note": "meglio di 32,5 x 6 del 10/11"
+        },
+        {
+          "esercizio": "Pectoral fly",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 30,
+          "unita": "per lato",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 35,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 35,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 35,
+          "unita": "per lato",
+          "reps": 3,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down ai cavi",
+          "variante": "barretta, due braccia",
+          "kg": 15,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down ai cavi",
+          "variante": "barretta, due braccia",
+          "kg": 20,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down ai cavi",
+          "variante": "barretta, due braccia",
+          "kg": 20,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 22.5,
+          "unita": "totali",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "totali",
+          "reps": 6,
+          "note": "meglio di 25 x 4 del 15/11"
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Peso corporeo: 71,5 kg (pantaloni Protect e scarpe Asics)"
+      ],
+      "pesoCorporeo": 71.5
+    },
+    {
+      "data": "2026-11-27",
+      "etichetta": "venerdì, schiena",
+      "serie": [
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 7,
+          "note": "riscaldamento"
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 60,
+          "unita": "",
+          "reps": 6,
+          "note": "record, prima 60 x 4 il 20/11"
+        },
+        {
+          "esercizio": "Lat machine",
+          "variante": "",
+          "kg": 60,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 35,
+          "unita": "",
+          "reps": 7,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 45,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 5,
+          "note": "eguaglia record del 16/11"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 45,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 35,
+          "unita": "",
+          "reps": 5,
+          "note": "drop set subito dopo"
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Trazioni presa larga (assistite): 14 kg aiuto (reps non comunicate)",
+        "Trazioni presa larga (assistite): 14 kg aiuto (reps non comunicate)",
+        "Peso corporeo: 68,9 kg (pantaloni corti, scarpe Salomon e t-shirt; non confrontabile con 71,5 del 23/11 con Protect)"
+      ],
+      "pesoCorporeo": 68.9
+    },
+    {
+      "data": "2026-11-29",
+      "etichetta": "domenica, petto/spalle",
+      "serie": [
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 20,
+          "unita": "",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 25,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 30,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 35,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Chest press",
+          "variante": "macchina, seduto",
+          "kg": 35,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 10,
+          "unita": "per lato",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 15,
+          "unita": "per lato",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 17.5,
+          "unita": "per lato",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 10,
+          "note": "uguale al 20 per lato x 10 del 19/11; il record resta 27,5 per lato x 3"
+        },
+        {
+          "esercizio": "Curl manubri",
+          "variante": "",
+          "kg": 8,
+          "unita": "per manubrio",
+          "reps": 10,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Peso corporeo: 70,5 kg (pantaloni Protect e scarpe Asics; confrontabile con 71,5 del 23/11; mangiato poco oggi, ieri non in modalità bulk, febbre)"
+      ],
+      "pesoCorporeo": 70.5
+    },
+    {
+      "data": "2026-12-01",
+      "etichetta": "martedì, petto/spalle/braccia",
+      "serie": [
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 30,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 35,
+          "unita": "per lato",
+          "reps": 4,
+          "note": "record di carico, prima 30 per lato x 5 il 3/11; poi fallito"
+        },
+        {
+          "esercizio": "Incline chest press (dischi)",
+          "variante": "dischi",
+          "kg": 35,
+          "unita": "per lato",
+          "reps": 4,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 7.5,
+          "unita": "",
+          "reps": 10,
+          "note": "riscaldamento"
+        },
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 12.5,
+          "unita": "",
+          "reps": 10,
+          "note": "meglio di 10 x 12 del 1/11"
+        },
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 15,
+          "unita": "",
+          "reps": 4,
+          "note": "nuovo carico massimo"
+        },
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 10,
+          "unita": "",
+          "reps": 5,
+          "note": "drop set"
+        },
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 15,
+          "unita": "",
+          "reps": 4,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down alla corda",
+          "variante": "cavi, due mani",
+          "kg": 10,
+          "unita": "",
+          "reps": 5,
+          "note": "drop set"
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 20,
+          "unita": "per lato",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 30,
+          "unita": "per lato",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Wide chest press (macchina, dischi)",
+          "variante": "macchina, dischi",
+          "kg": 35,
+          "unita": "per lato",
+          "reps": 5,
+          "note": "eguaglia record"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 20,
+          "unita": "totali",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 25,
+          "unita": "totali",
+          "reps": 6,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "totali",
+          "reps": 4,
+          "note": "record, prima 30 x 3 il 20/11"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "totali",
+          "reps": 3,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Peso corporeo: 70,5 kg (pantaloni Protect e scarpe Asics; confrontabile con 70,5 del 29/11 e 71,5 del 23/11)"
+      ],
+      "pesoCorporeo": 70.5
+    },
+    {
+      "data": "2026-12-02",
+      "etichetta": "mercoledì, schiena/spalle; Dilan era stanco",
+      "serie": [
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 28,
+          "unita": "aiuto",
+          "reps": 10,
+          "note": "meglio di 28 x 8"
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 21,
+          "unita": "aiuto",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni presa larga (assistite)",
+          "variante": "assistite",
+          "kg": 14,
+          "unita": "aiuto",
+          "reps": 6,
+          "note": "meglio di 14 x 4 del 6/11"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 50,
+          "unita": "",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 60,
+          "unita": "",
+          "reps": 5,
+          "note": "record di carico, prima 50 x 5; esecuzione sporca"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 60,
+          "unita": "",
+          "reps": 3,
+          "note": "drop set"
+        },
+        {
+          "esercizio": "Rematore da seduto",
+          "variante": "",
+          "kg": 40,
+          "unita": "",
+          "reps": 6,
+          "note": "drop set"
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Trazioni (corpo libero)",
+          "variante": "corpo libero",
+          "kg": 0,
+          "unita": "corpo libero",
+          "reps": 4,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down a braccia tese",
+          "variante": "cavi, straight-arm, capo lungo tricipite",
+          "kg": 5,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down a braccia tese",
+          "variante": "cavi, straight-arm, capo lungo tricipite",
+          "kg": 7.5,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Push down a braccia tese",
+          "variante": "cavi, straight-arm, capo lungo tricipite",
+          "kg": 10,
+          "unita": "",
+          "reps": 10,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press multipower",
+          "variante": "Technogym, peso bilanciere sconosciuto",
+          "kg": 5,
+          "unita": "per lato",
+          "reps": 8,
+          "note": ""
+        },
+        {
+          "esercizio": "Shoulder press multipower",
+          "variante": "Technogym, peso bilanciere sconosciuto",
+          "kg": 10,
+          "unita": "per lato",
+          "reps": 6,
+          "note": ""
+        }
+      ],
+      "corse": [],
+      "altro": [
+        "Rematore da seduto: 20 kg (drop finale, facilissimo; reps non comunicate)",
+        "Peso corporeo: 68,5 kg (pantaloni Protect e scarpe da corsa Salomon; combinazione nuova rispetto a Protect e Asics e a pantaloncini e Salomon; l'unico precedente simile è il 12/11: 69 kg con Salomon e Protect pesanti)"
+      ],
+      "pesoCorporeo": 68.5
+    },
+    {
+      "data": "2026-12-03",
+      "etichetta": "giovedì, petto/braccia",
+      "serie": [
+        {
+          "esercizio": "Panca inclinata manubri",
+          "variante": "60°",
+          "kg": 8,
+          "unita": "per manubrio",
+          "reps": 5,
+          "note": ""
+        },
+        {
+          "esercizio": "Panca inclinata manubri",
+          "variante": "60°",
+          "kg": 14,
+          "unita": "per manubrio",
+          "reps": 5,
+          "note": "presa neutra/hammer"
+        },
+        {
+          "esercizio": "Panca inclinata manubri",
+          "variante": "60°",
+          "kg": 14,
+          "unita": "per manubrio",
+          "reps": 4,
+          "note": "presa normale"
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "totali",
+          "reps": 3,
+          "note": ""
+        },
+        {
+          "esercizio": "Curl bicipiti",
+          "variante": "macchina",
+          "kg": 30,
+          "unita": "totali",
+          "reps": 4,
+          "note": "eguaglia record del 1/12"
+        }
+      ],
+      "corse": [],
+      "altro": []
+    }
+  ],
+  "test1RM": [
+    {
+      "data": "2026-10-05",
+      "esercizio": "Chest press",
+      "kg": 56.6
+    },
+    {
+      "data": "2026-10-26",
+      "esercizio": "Chest press",
+      "kg": 58.5
+    }
+  ],
+  "misure": [
+    {
+      "data": "2026-11-16",
+      "parte": "Bicipite",
+      "cm": 34,
+      "nota": "5 cm sotto l’ascella, braccio rilassato"
+    }
+  ],
+  "pesi": [
+    {
+      "data": "2026-10-29",
+      "kg": 68.8,
+      "nota": "sera, pantaloni Protect e scarpe"
+    },
+    {
+      "data": "2026-11-01",
+      "kg": 67,
+      "nota": "senza i pantaloni Protect dell'altra volta; non confrontabile esattamente con 68,8 del 29/10"
+    },
+    {
+      "data": "2026-11-05",
+      "kg": 68,
+      "nota": "pantaloni corti leggeri e scarpe Asics"
+    },
+    {
+      "data": "2026-11-12",
+      "kg": 69,
+      "nota": "sera, scarpe Salomon e pantaloni Protect pesanti; stessi pantaloni Protect del 29/10"
+    },
+    {
+      "data": "2026-11-15",
+      "kg": 69.5,
+      "nota": "pantaloni leggeri soliti + scarpe Asics, non le Salomon"
+    },
+    {
+      "data": "2026-11-19",
+      "kg": 69.7,
+      "nota": "abbigliamento non indicato"
+    },
+    {
+      "data": "2026-11-23",
+      "kg": 71.5,
+      "nota": "pantaloni Protect e scarpe Asics"
+    },
+    {
+      "data": "2026-11-27",
+      "kg": 68.9,
+      "nota": "pantaloni corti, scarpe Salomon e t-shirt; non confrontabile con 71,5 del 23/11 con Protect"
+    },
+    {
+      "data": "2026-11-29",
+      "kg": 70.5,
+      "nota": "pantaloni Protect e scarpe Asics; confrontabile con 71,5 del 23/11; mangiato poco oggi, ieri non in modalità bulk, febbre"
+    },
+    {
+      "data": "2026-12-01",
+      "kg": 70.5,
+      "nota": "pantaloni Protect e scarpe Asics; confrontabile con 70,5 del 29/11 e 71,5 del 23/11"
+    },
+    {
+      "data": "2026-12-02",
+      "kg": 68.5,
+      "nota": "pantaloni Protect e scarpe da corsa Salomon; combinazione nuova rispetto a Protect e Asics e a pantaloncini e Salomon; l'unico precedente simile è il 12/11: 69 kg con Salomon e Protect pesanti"
+    }
+  ],
+  "obiettivi": [
+    {
+      "nome": "Curl manubri",
+      "esercizio": "Curl manubri",
+      "kg": 17.5,
+      "unita": "per manubrio",
+      "reps": 10,
+      "nota": "obiettivo di diversi mesi"
+    },
+    {
+      "nome": "Trazioni (corpo libero)",
+      "esercizio": "Trazioni (corpo libero)",
+      "kg": 0,
+      "unita": "corpo libero",
+      "reps": 10,
+      "nota": "in una serie"
+    },
+    {
+      "nome": "Rematore da seduto",
+      "esercizio": "Rematore da seduto",
+      "kg": 60,
+      "unita": "",
+      "reps": 10,
+      "nota": "il 2/12 le 60 x 5 erano sporche; migliore pulito 50 x 5"
+    },
+    {
+      "nome": "Curl bicipiti (macchina, preacher)",
+      "esercizio": "Curl bicipiti",
+      "kg": 40,
+      "unita": "totali",
+      "reps": 8,
+      "nota": "+2,5 kg alla volta, 8 pulite prima di salire"
+    }
+  ]
+}
