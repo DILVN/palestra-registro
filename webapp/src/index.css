@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  --bg: #000; --card: #1c1c1e; --linea: #2c2c2e; --testo: #f5f5f7; --muted: #8e8e93; --acc: #c8ff2e;
+  --bg: #000; --card: #1c1c1e; --linea: #2c2c2e; --testo: #f5f5f7; --muted: #8e8e93; --acc: #d0d0d4;
   font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', Inter, system-ui, sans-serif;
   background: var(--bg); color: var(--testo); -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased;
 }
@@ -35,7 +35,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .spark { width: 120px; }
 .grafico { width: 100%; height: auto; display: block; margin: 10px 0 4px; overflow: visible; }
 .linea { fill: none; stroke: var(--acc); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
-.area { fill: rgba(200, 255, 46, .08); }
+.area { fill: rgba(208, 208, 212, .08); }
 .punto { fill: var(--acc); stroke: var(--card); stroke-width: 3; }
 .grafico.peso-line .linea { stroke-width: 2.5; }
 .val { fill: var(--testo); font-size: 14px; font-weight: 700; }

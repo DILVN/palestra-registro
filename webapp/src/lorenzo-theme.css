@@ -1,0 +1,73 @@
+/* Adapted from LvelaCOQ/workout-journal's native dark interface.
+   Keep the existing journal data, units and calculations authoritative. */
+:root { --bg:#0b0b0c; --card:#1c1c1e; --linea:#ffffff10; --testo:#f1f1f2; --muted:#a5a5ab; --acc:#d0d0d4; color-scheme:dark; background:var(--bg); }
+body { background:var(--bg); color:var(--testo); }
+.app { max-width:640px; padding:24px 24px calc(env(safe-area-inset-bottom) + 116px); }
+.testa { margin:12px 0 32px; }
+.testa h1 { font-size:34px; font-weight:550; letter-spacing:-1.3px; }
+.testa .occhiello { font-size:14px; color:var(--muted); }
+.sez { font-size:22px; font-weight:530; letter-spacing:-.6px; margin:34px 0 14px; }
+.sez-sub { font-size:13px; line-height:1.55; margin:0 0 16px; max-width:58ch; }
+.card { background:var(--card); border:0; border-radius:24px; padding:22px; margin-bottom:16px; }
+.numeri strong,.grande { font-weight:450; letter-spacing:-1.3px; }
+.numeri div:first-child strong,.delta,.indietro,.ob-testa .best { color:var(--testo); }
+.nota,.ob-righe { color:var(--muted); line-height:1.5; }
+.chip { background:#252526; color:var(--muted); }
+.area { fill:#ffffff08; }
+.punto { stroke:var(--card); }
+.lista { padding:4px 0; }
+.lista button { min-height:72px; }
+.lista .nome { font-weight:500; }
+.lista .nome small { line-height:1.5; }
+.sessione { padding:0; }
+.sessione .riga { min-height:76px; }
+.sessione .riga b { font-weight:500; }
+.serie em { white-space:normal; overflow:visible; text-overflow:clip; line-height:1.4; }
+.ob-barra { height:4px; background:#343436; }
+.ob-barra i { background:#d0d0d4; }
+.tabbar { left:50%; right:auto; transform:translateX(-50%); bottom:max(10px,env(safe-area-inset-bottom)); width:calc(100% - 32px); max-width:440px; border:1px solid #ffffff10; border-radius:30px; background:#242426e8; padding:8px; box-shadow:0 8px 32px #0005; backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px); z-index:20; }
+.tabbar button { padding:7px 12px; min-height:48px; color:#a5a5ad; font-weight:500; border-radius:22px; font-size:11px; }
+.tabbar button.on { color:#f1f1f2; background:#ffffff12; }
+.tabbar svg { width:21px; height:21px; }
+.journal-tools { max-width:640px; margin:auto; padding:calc(env(safe-area-inset-top) + 22px) 24px 0; display:flex; justify-content:space-between; align-items:center; }
+.journal-tools button { min-height:44px; font-size:14px; color:#a5a5ab; padding:10px 14px; border-radius:24px; }
+.journal-tools .new-entry { background:#f1f1f2; color:#171718; font-weight:550; }
+button:disabled { opacity:.45; cursor:not-allowed; }
+button:focus-visible,a:focus-visible { outline:2px solid #d0d0d4; outline-offset:4px; }
+.journal-notice { max-width:592px; margin:12px auto; padding:12px 20px; font-size:14px; color:#d5d5d9; }
+.entry-sheet { position:fixed; inset:auto 0 0; margin:0 auto; width:100%; max-width:580px; max-height:calc(100dvh - 24px); overflow:auto; background:#1c1c1e; color:#f1f1f2; border:1px solid #ffffff12; border-bottom:0; border-radius:30px 30px 0 0; padding:10px 24px calc(28px + env(safe-area-inset-bottom)); overscroll-behavior:contain; }
+.entry-sheet::backdrop { background:#0009; backdrop-filter:blur(5px); }
+.sheet-handle { width:36px; height:4px; margin:0 auto 18px; border-radius:3px; background:#64646f; }
+.sheet-header { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:24px; }
+.sheet-header h2 { font-size:22px; letter-spacing:-.6px; font-weight:530; margin:0; }
+.sheet-close { width:44px; height:44px; border-radius:50%; background:#303033; text-align:center; font-size:28px; }
+.entry-tabs { display:flex; gap:4px; padding:4px; border-radius:14px; background:#0b0b0c; margin-bottom:24px; }
+.entry-tabs button { flex:1; text-align:center; font-size:14px; padding:12px 6px; border-radius:10px; color:#a5a5ab; }
+.entry-tabs button[aria-pressed=true] { background:#343436; color:#fff; }
+.field { display:block; font-size:13px; color:#a5a5ab; margin:16px 0; }
+.field input,.field select,.field textarea { display:block; width:100%; min-width:0; margin-top:8px; font:inherit; font-size:16px; color:#f1f1f2; border:1px solid #ffffff12; border-radius:12px; background:#252526; padding:13px 12px; min-height:48px; }
+.field input:focus,.field select:focus,.field textarea:focus { outline:2px solid #a5a5ab; outline-offset:2px; }
+.field input::placeholder,.field textarea::placeholder { color:#8b8b91; }
+.field input:disabled { opacity:.45; }
+.set-editor { margin:24px 0 16px; padding:8px 16px 12px; border:1px solid #ffffff10; border-radius:18px; }
+.set-editor legend { font-size:14px; padding:0 8px; color:#d0d0d4; }
+.set-numbers { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.set-numbers input,.weight-entry input { font-size:28px; font-variant-numeric:tabular-nums; letter-spacing:-1px; }
+.weight-entry>span { float:right; }
+.secondary-action { width:100%; text-align:center; border-radius:14px; padding:15px; background:#303033; font-size:15px; }
+.remove-set { color:#bc7c88; font-size:12px; min-height:44px; }
+.save-entry { width:100%; border-radius:18px; background:#f1f1f2; color:#171718; min-height:54px; text-align:center; font-size:17px; font-weight:550; margin-top:12px; }
+.storage-hint { color:#a5a5ab; font-size:12px; line-height:1.5; }
+.entry-error { color:#e7a5b1; font-size:14px; }
+.calendar { background:#1c1c1e; border-radius:24px; padding:20px; margin-bottom:24px; }
+.calendar-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.calendar-header h2 { font-size:18px; font-weight:500; margin:0; text-transform:capitalize; }
+.calendar-header button { min-width:44px; min-height:44px; text-align:center; font-size:24px; }
+.calendar-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; }
+.calendar-grid>span { text-align:center; font-size:11px; padding:8px 0; color:#8b8b91; }
+.calendar-grid button { aspect-ratio:1; min-height:36px; text-align:center; border-radius:50%; position:relative; font-size:14px; }
+.calendar-grid button[data-workout=true]::after { content:''; width:4px; height:4px; border-radius:50%; background:#bc7c88; position:absolute; bottom:4px; left:calc(50% - 2px); }
+.calendar-grid button[aria-pressed=true] { background:#f1f1f2; color:#171718; }
+.calendar-clear { font-size:13px; min-height:44px; color:#a5a5ab; margin-top:8px; }
+@media (min-width:800px) { .app { max-width:760px; } .journal-tools { max-width:760px; } .entry-sheet { inset:5vh 0 auto; border-radius:28px; max-height:90dvh; border-bottom:1px solid #ffffff12; } }
+@media(prefers-reduced-motion:no-preference) { .entry-sheet[open] { animation:sheet-enter 260ms cubic-bezier(.22,1,.36,1); } @keyframes sheet-enter { from {opacity:0;transform:translateY(24px)} to {opacity:1;transform:none} } }

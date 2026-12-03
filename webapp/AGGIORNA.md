@@ -73,3 +73,26 @@ curl -s -o /dev/null -w "%{http_code}\n" https://palestra-registro.vercel.app/
 ```
 Deve rispondere `200` con l'HTML dell'app (titolo "Palestra – Registro"), senza login.
 Se risponde `302` verso `https://vercel.com/sso-api…`, la protezione è stata riattivata.
+
+## Interfaccia e nuovi inserimenti (dicembre 2026)
+
+Il tema in `src/lorenzo-theme.css` riprende la palette e i componenti dell'app
+[LvelaCOQ/workout-journal](https://github.com/LvelaCOQ/workout-journal): superfici
+scure, tipografia chiara, navigazione flottante, calendario e moduli dal basso.
+Il salvataggio server e il diario inizialmente vuoto di quel progetto **non** sono
+stati importati. Registro, unità di carico, note e calcoli precedenti restano la base.
+
+**Registra** aggiunge allenamenti (più serie, unità e note) oppure peso corporeo.
+I nuovi dati sono salvati soltanto nel browser/dispositivo corrente, nella chiave
+`palestra-registro:entries:v1`; non sono sincronizzati con GitHub o altri dispositivi.
+**Esporta** scarica il registro completo, più le nuove registrazioni con i loro ID.
+Conservare questa copia prima di cambiare dispositivo o cancellare i dati del browser.
+Non esiste un reset automatico, né un comando per eliminare lo storico importato.
+
+`registro.md` resta la fonte degli aggiornamenti condivisi pubblicati tramite build.
+Per integrare gli inserimenti locali nello storico condiviso occorre riconciliare
+l'esportazione e gli ID: non ricopiare gli stessi inserimenti due volte.
+
+Verifica: `npm test`, `npm run lint`, `npm run build`. Con Playwright e i browser
+Chromium/WebKit disponibili, `node tests/browser.cjs http://127.0.0.1:5174`
+verifica inserimento, note, ricaricamento ed esportazione in contesti isolati.
