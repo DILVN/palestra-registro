@@ -71,3 +71,19 @@ button:focus-visible,a:focus-visible { outline:2px solid #d0d0d4; outline-offset
 .calendar-clear { font-size:13px; min-height:44px; color:#a5a5ab; margin-top:8px; }
 @media (min-width:800px) { .app { max-width:760px; } .journal-tools { max-width:760px; } .entry-sheet { inset:5vh 0 auto; border-radius:28px; max-height:90dvh; border-bottom:1px solid #ffffff12; } }
 @media(prefers-reduced-motion:no-preference) { .entry-sheet[open] { animation:sheet-enter 260ms cubic-bezier(.22,1,.36,1); } @keyframes sheet-enter { from {opacity:0;transform:translateY(24px)} to {opacity:1;transform:none} } }
+
+/* Interface Craft: one focal number, evidence on demand, existing card language. */
+.strength-index { margin-top:32px; }
+.strength-index h2 { font-size:20px; margin:8px 0 16px; }
+.strength-value { font-size:clamp(42px,12vw,64px); letter-spacing:-.05em; line-height:1.1; font-weight:600; margin:0 0 12px; font-variant-numeric:tabular-nums; }
+.strength-caption { max-width:42ch; line-height:1.5; }
+.strength-index details { border-top:1px solid #ffffff18; margin-top:16px; padding-top:8px; }
+.strength-index summary { cursor:pointer; padding:14px 0; min-height:44px; font-size:14px; }
+.strength-index summary:focus-visible { outline:2px solid #e8e8ed; outline-offset:4px; border-radius:4px; }
+.strength-index details p { font-size:13px; line-height:1.6; color:#b5b5bd; }
+.strength-list { list-style:none; padding:0; margin:0; }
+.strength-list li { padding:16px 0; border-top:1px solid #ffffff12; }
+.strength-row { display:flex; gap:16px; justify-content:space-between; align-items:baseline; }
+.strength-row strong { font-size:14px; }
+.strength-row span { white-space:nowrap; font-variant-numeric:tabular-nums; font-size:15px; }
+.strength-list p { margin:5px 0 0; overflow-wrap:anywhere; }

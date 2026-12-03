@@ -4,6 +4,7 @@ import EntrySheet from './components/EntrySheet';
 import { readEntries, appendEntry, mergeJournal, STORAGE_KEY } from './journal-storage';
 import './lorenzo-theme.css';
 import { StackedBars } from './components/StackedBars';
+import StrengthIndex from './components/StrengthIndex';
 import originalData from './data/registro.json';
 
 // ---------- utilità ----------
@@ -549,7 +550,8 @@ function Home({ apri }) {
         </>
       )}
 
-      <h2 className="sez">Kg sollevati</h2>
+      <StrengthIndex journal={dati} />
+      <h2 className="sez">Volume di allenamento</h2>
       <p className="sez-sub">Carico × ripetizioni di ogni serie, riscaldamento compreso. I dischi per lato e i manubri valgono il doppio; trazioni e dips a corpo libero usano il peso corporeo. La corsa non conta.</p>
       <section className="card forza">
         <p className="occhiello">{indice.etichetta}</p>
